@@ -67,7 +67,7 @@
     "globals": "16.5.0",
     "jsqr": "1.4.0",
     "prettier": "3.6.2",
-    "prettier-plugin-svelte": "3.4.0",
+    "prettier-plugin-svelte": "4.2.0",
     "svelte-check": "4.3.3",
     "tailwindcss": "4.1.17",
     "typescript": "5.9.3",
