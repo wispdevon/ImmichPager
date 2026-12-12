@@ -58,7 +58,7 @@
     "@eslint/js": "9.39.1",
     "@playwright/test": "1.56.0",
     "@sveltejs/vite-plugin-svelte": "6.2.1",
-    "@tailwindcss/vite": "4.1.17",
+    "@tailwindcss/vite": "4.3.5",
     "@types/css-tree": "^3.2.0",
     "@types/culori": "4.0.1",
     "@types/node": "22.19.0",
